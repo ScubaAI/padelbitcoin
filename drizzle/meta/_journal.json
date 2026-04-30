@@ -1,0 +1,20 @@
+{
+  "version": "5",
+  "dialect": "pg",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1777521622431,
+      "tag": "0000_flat_wolf_cub",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1777524048628,
+      "tag": "0001_chunky_cammi",
+      "breakpoints": true
+    }
+  ]
+}
